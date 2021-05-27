@@ -16,3 +16,7 @@ _**3. Diagrama de flujo:**_
 
 ![](https://github.com/aigora/twIQ_2021-tupmtaller/blob/master/Images/DIAGRAMA%20DE%20FLUJO%20TUPMTALLER.png)
 
+_**4. Explicación del programa basado en imágenes:**_ 
+
+![](https://github.com/aigora/twIQ_2021-tupmtaller/blob/master/Images/1.png)
+
