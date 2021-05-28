@@ -37,6 +37,7 @@ Por otro lado pulsando la tecla 3, podrás salir del programa.
 ![](https://github.com/aigora/twIQ_2021-tupmtaller/blob/master/Images/5.png)
 
 A continuación puedes ver el menú de opciones del programa:
+
 1-Comprar: sirve para adquirir los servicios.
 
 2- Mis puntos: para ver tus puntos acumulados.
